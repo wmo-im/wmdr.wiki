@@ -48,7 +48,8 @@ for i in output-dir/*.xml do pyoscar upload -x $i -at <API_TOKEN> -e prod
 ```
 ## Notes
 
-- the above 2-step process writes WIGOS files to disk and then publishes them to OSCAR.  Depending on your
+- scheduling: currently this is run as a weekly process but can be implement as per user requirements (e.g. hourly, daily, or event-driven)
+- the above is a 2-step process writes WIGOS files to disk and then publishes them to OSCAR.  Depending on your
 requirements and environment and development workflow, you can create the entire data workflow in memory
 and stream accordingly to OSCAR
 - the above can also be modified to run the entire workflow as a single step foreach metadata record
