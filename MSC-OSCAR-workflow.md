@@ -11,8 +11,12 @@ This document will provide an outline of how we provide WIGOS metadata to OSCAR 
 ```
 MSC station metadata repository  ->  produce WIGOS XML  ->  publish to OSCAR
 
-        database                  YAML files -> pygeometa      pyoscar
+        database                     YAML -> pygeometa          pyoscar
 ```
+
+### Description
+- script reads MSC databases to send YAML objects to pygeometa and creates WIGOS XML files on disk
+- pyoscar publishes WIGOS XML files to OSCAR
 
 ## Requirements and tools
 
@@ -20,6 +24,7 @@ Python 3 is required. [Conda](https://docs.conda.io/en/latest/) or [venv](https:
 
 - [pygeometa](https://geopython.github.io/pygeometa): Python package to generate geospatial metadata.  WIGOS metadata is a supported standard
 - [pyoscar](https://github.com/wmo-cop/pyoscar): Pythonic API to WMO OSCAR
+
 
 ## Workflow
 
