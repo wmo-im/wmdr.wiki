@@ -41,10 +41,10 @@ pip install pygeometa pyoscar
 python my-generate-wigos-xml-files.py  # example, writes WIGOS XML to disk to, say, output-dir
 
 # publish to OSCAR DEPL (default)
-for i in output-dir/*.xml do pyoscar upload -x $i -at <API_TOKEN> -e depl
+for i in output-dir/*.xml; do pyoscar upload -x $i -at <API_TOKEN> -e depl; done
 
 # publish to OSCAR production
-for i in output-dir/*.xml do pyoscar upload -x $i -at <API_TOKEN> -e prod
+for i in output-dir/*.xml; do pyoscar upload -x $i -at <API_TOKEN> -e prod; done
 ```
 ## Notes
 
