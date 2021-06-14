@@ -12,11 +12,11 @@ Other aspects relevant to the properties of the particle phase of aerosol can be
 * `observedProperty = variable x matrix` 
     * matrix = the specific physical phase of interest for the observation - NB: See [#278](https://github.com/wmo-im/wmds/issues/278) for discussion.
     * variable = biogeochemical species or physical quantity
-* `properties = geometry x particleSizeRange x sizing methodology x pressure x temperature x humidity x wavelength/frequency`
+* `parameters = geometry x particleSizeRange x sizing methodology x pressure x temperature x humidity x wavelength/frequency`
     * geometry = {point|line|area|volume|vertical profile|total column} as defined in [Geometry](http://codes.wmo.int/wmdr/Geometry)
     * particleSizeRange - see [#270](https://github.com/wmo-im/wmds/issues/270) for discussion.
 
-O&M supports the description of `properties` as _name x value_ pairs. These will use controlled vocabularies for the most part. In this way, the validation of WMDR metadata records can be facilitated.
+O&M supports the description of `parameters` as _name x value_ pairs. These will use controlled vocabularies for the most part. In this way, the validation of WMDR metadata records can be facilitated.
 
 * `OM_Process = sampling x processing x reporting`
 * `sampling` = sampling_strategy (needs further discussion)
